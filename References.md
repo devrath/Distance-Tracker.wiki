@@ -7,4 +7,4 @@
 * [**`Medium`**](https://medium.com/androiddevelopers/using-hilts-viewmodelcomponent-53b46515c4f4)
 
 ## `Others`
-* [Expanding Floating Action bar](https://medium.com/nerd-for-tech/how-to-add-extended-floating-action-button-in-android-android-studio-java-481cc9b3cdcb)
+* [**`Expanding Floating Action bar`**](https://medium.com/nerd-for-tech/how-to-add-extended-floating-action-button-in-android-android-studio-java-481cc9b3cdcb)
