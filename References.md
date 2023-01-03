@@ -8,3 +8,7 @@
 
 ## `Others`
 * [**`Expanding Floating Action bar`**](https://medium.com/nerd-for-tech/how-to-add-extended-floating-action-button-in-android-android-studio-java-481cc9b3cdcb)
+
+## `DarkMode/LightMode Toggling`
+* [**`Project reference`**](https://github.com/devrath/android-congenial-fortnight-darktheme)
+* [**`Restarting Activity smoothly by animating`**](https://stackoverflow.com/a/68316600/1083093)
